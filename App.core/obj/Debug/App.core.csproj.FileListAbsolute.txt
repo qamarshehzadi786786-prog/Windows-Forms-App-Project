@@ -1,0 +1,6 @@
+C:\Users\Fast computers\source\repos\WindowsFormsApp1\App.core\bin\Debug\App.core.dll
+C:\Users\Fast computers\source\repos\WindowsFormsApp1\App.core\bin\Debug\App.core.pdb
+C:\Users\Fast computers\source\repos\WindowsFormsApp1\App.core\obj\Debug\App.core.csproj.AssemblyReference.cache
+C:\Users\Fast computers\source\repos\WindowsFormsApp1\App.core\obj\Debug\App.core.csproj.CoreCompileInputs.cache
+C:\Users\Fast computers\source\repos\WindowsFormsApp1\App.core\obj\Debug\App.core.dll
+C:\Users\Fast computers\source\repos\WindowsFormsApp1\App.core\obj\Debug\App.core.pdb
